@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=V2 ChincheMalva Visual Sensible
+Comment=Abre la v2 con ventana y modo sensible
+Exec=/usr/bin/x-terminal-emulator -e /home/pi/Desktop/Proyecto2026/V2ChincheMalva/Lanzadores/V2_Visual_Sensible.sh
+Path=/home/pi/Desktop/Proyecto2026/V2ChincheMalva
+Terminal=false
+Icon=video-display
+Categories=Utility;

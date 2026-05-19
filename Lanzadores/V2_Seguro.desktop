@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=V2 ChincheMalva Seguro
+Comment=Abre la v2 sin ventana, modo estable
+Exec=/usr/bin/x-terminal-emulator -e /home/pi/Desktop/Proyecto2026/V2ChincheMalva/Lanzadores/V2_Seguro.sh
+Path=/home/pi/Desktop/Proyecto2026/V2ChincheMalva
+Terminal=false
+Icon=utilities-terminal
+Categories=Utility;

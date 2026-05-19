@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.pyo
+*.zip
+
+.lgd-*
+
+config/runtime.env
+
+data/*.pid
+data/*.db
+data/*.jsonl
+data/*.json
+data/*.jpg
+data/logs/*.log
+
+logs/*.log

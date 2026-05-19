@@ -1,0 +1,20 @@
+[Unit]
+Description=V2 ChincheMalva IMX500 Camera API
+After=network-online.target tailscaled.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=pi
+Group=pi
+WorkingDirectory=/home/pi/Desktop/Proyecto2026/V2ChincheMalva
+Environment=CHINCHE_RUNTIME_CONFIG=/home/pi/Desktop/Proyecto2026/V2ChincheMalva/config/runtime.env
+EnvironmentFile=-/home/pi/Desktop/Proyecto2026/V2ChincheMalva/config/runtime.env
+ExecStart=/home/pi/Desktop/Proyecto2026/V2ChincheMalva/Lanzar_V2_Camara_API.sh
+Restart=always
+RestartSec=8
+KillMode=control-group
+TimeoutStopSec=20
+
+[Install]
+WantedBy=multi-user.target
